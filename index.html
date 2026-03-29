@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Snake</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div id="score-display">SCORE <span id="score">00</span></div>
+
+  <div id="wrapper">
+
+    <!-- Start Screen -->
+    <div id="start-screen">
+      <h1 class="title">SNAKE</h1>
+      <p class="subtitle">use arrow keys to move</p>
+      <button id="play-btn">▶ PLAY</button>
+    </div>
+
+    <!-- Game Canvas (hidden initially) -->
+    <canvas id="game-canvas" width="400" height="400"></canvas>
+
+    <!-- Game Over Screen -->
+    <div id="gameover-screen">
+      <h2>GAME OVER</h2>
+      <p>SCORE: <span id="final-score">0</span></p>
+      <button id="restart-btn">↺ RESTART</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
